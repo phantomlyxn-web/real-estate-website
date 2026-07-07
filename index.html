@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrimeNest Realty</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h1>PrimeNest Realty</h1>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#properties">Properties</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p>Find Your Dream Home</p>
+            <h2>Modern Homes For Better Living</h2>
+            <a href="#properties" class="btn">View Properties</a>
+        </div>
+    </section>
+
+    <section class="properties" id="properties">
+        <p class="section-label">Featured Listings</p>
+        <h2>Premium Properties</h2>
+
+        <div class="property-container">
+            <div class="property-card">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Modern family house">
+
+                <div class="property-content">
+                    <h3>Modern Family House</h3>
+                    <p>Los Angeles, California</p>
+
+                    <div class="property-info">
+                        <span>4 Beds</span>
+                        <span>3 Baths</span>
+                        <span>2,450 sqft</span>
+                    </div>
+
+                    <strong>$850,000</strong>
+                    <button class="details-btn">View Details</button>
+                </div>
+            </div>
+
+            <div class="property-card">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Luxury villa">
+
+                <div class="property-content">
+                    <h3>Luxury Villa</h3>
+                    <p>Miami, Florida</p>
+
+                    <div class="property-info">
+                        <span>5 Beds</span>
+                        <span>4 Baths</span>
+                        <span>3,800 sqft</span>
+                    </div>
+
+                    <strong>$1,250,000</strong>
+                    <button class="details-btn">View Details</button>
+                </div>
+            </div>
+
+            <div class="property-card">
+                <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=80" alt="City apartment">
+
+                <div class="property-content">
+                    <h3>City Apartment</h3>
+                    <p>New York City, New York</p>
+
+                    <div class="property-info">
+                        <span>2 Beds</span>
+                        <span>2 Baths</span>
+                        <span>1,200 sqft</span>
+                    </div>
+
+                    <strong>$620,000</strong>
+                    <button class="details-btn">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <p class="section-label">Our Services</p>
+        <h2>How We Help You</h2>
+
+        <div class="service-container">
+            <div class="service-box">
+                <h3>Buy Property</h3>
+                <p>Find homes that match your budget, lifestyle, and location needs.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Sell Property</h3>
+                <p>List your property professionally and reach serious buyers faster.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Expert Guidance</h3>
+                <p>Get support with pricing, paperwork, visits, and final decisions.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Ready To Find Your New Home?</h2>
+        <p>Contact our real estate experts and start your property journey today.</p>
+        <a href="#" class="btn" id="contactBtn">Contact Agent</a>
+    </section>
+
+    <div class="popup" id="popup">
+        <div class="popup-box">
+            <h3 id="popupTitle">Request Received</h3>
+            <p id="popupText">Our agent will contact you shortly.</p>
+            <button id="closePopup">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
